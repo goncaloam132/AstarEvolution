@@ -1,0 +1,4 @@
+networkx
+matplotlib
+pandas
+pygame # algoritmo F2.1
